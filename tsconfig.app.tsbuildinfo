@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/draft/postlist.tsx","./src/components/feedback/alert.tsx","./src/components/post/mediapreview.tsx","./src/components/post/mediaupload.tsx","./src/components/post/postcomposer.tsx","./src/constants/platforms.ts","./src/services/mediaservice.ts","./src/services/postservice.ts","./src/types/index.ts"],"version":"5.9.3"}
